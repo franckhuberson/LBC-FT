@@ -1,0 +1,45 @@
+{
+  "lightgbm_baseline": {
+    "precision": 0.39141414141414144,
+    "recall": 0.07848101265822785,
+    "f1": 0.130746520455504,
+    "false_positives": 241,
+    "true_positives": 155
+  },
+  "lightgbm_ultra": {
+    "threshold": 0.10276392394132546,
+    "precision": 0.0010395606790252448,
+    "recall": 1.0,
+    "f1": 0.002076962229784585,
+    "false_positives": 1897866,
+    "true_positives": 1975,
+    "false_negatives": 0
+  },
+  "gat": {
+    "precision": 0.054878048780487805,
+    "recall": 0.12778904665314403,
+    "f1": 0.07678244972577697,
+    "false_positives": 1085,
+    "true_positives": 63,
+    "false_negatives": 430,
+    "accuracy": 0.9894651770591736
+  },
+  "hybrid": {
+    "precision": 0.6454248366013072,
+    "recall": 0.8212058212058212,
+    "f1": 0.7227813357731017,
+    "false_positives": 1085,
+    "true_positives": 1975,
+    "false_negatives": 430,
+    "gain_fp": 1896781,
+    "gain_fp_percent": 99.9428305264966,
+    "gain_precision_percent": 61986.30718954248,
+    "gain_f1_percent": 34699.92680695334
+  },
+  "uncertain_zone": {
+    "size": 1899536,
+    "percentage": 99.92451226241748,
+    "frauds": 1884,
+    "normals": 1897652
+  }
+}
